@@ -1,1 +1,2 @@
-# SC302_DOCU_SOFTWARE
+# Esta es mi primera práctica con GitHub.
+
